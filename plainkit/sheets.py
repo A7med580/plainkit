@@ -64,7 +64,7 @@ class SheetReport:
         if counts:
             parts.append("fixed " + ", ".join(f"{count} {kind}" for kind, count in sorted(counts.items())))
         if self.skipped:
-            parts.append(f"skipped {len(self.skipped)} rows")
+            parts.append(f"skipped {len(self.skipped)} row" + ("s" if len(self.skipped) != 1 else ""))
         return "; ".join(parts)
 
     def lines(self) -> list[str]:
