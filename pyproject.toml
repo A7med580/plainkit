@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plainkit"
+version = "0.1.0"
+description = "Small, dependency-light Python pieces for the work that repeats on every project: Supabase access, Gemini calls with retry, messy Excel to clean records, contact dedupe, WhatsApp templates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Ahmed Mohamed Ahmed Ali" }]
+keywords = ["supabase", "gemini", "excel", "leads", "whatsapp", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+
+[project.urls]
+Homepage = "https://github.com/A7med580/plainkit"
+
+[tool.setuptools]
+packages = ["plainkit"]
