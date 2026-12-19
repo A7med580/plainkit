@@ -150,6 +150,14 @@ whatsapp: the booking confirmation, both languages
   en: Hi منى, your appointment at عيادة النور on الخميس 24 ديسمبر at 5 مساءً is confirmed. To change it, call 0101 234 5678.
 ```
 
+## A live check
+
+```bash
+GEMINI_API_KEY=... python3 examples/live_check.py
+```
+
+It writes a messy workbook to a temporary directory, reads it back, dedupes the rows, makes one real Gemini call and renders a message. It needs a key and a network connection; the tests need neither.
+
 ## Run the tests
 
 ```bash
