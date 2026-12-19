@@ -54,10 +54,10 @@ except GeminiQuotaError as error:
 
 Rate limits and 5xx responses are retried with exponential backoff and jitter, honouring `Retry-After` when the API sends one. The timeout is per attempt. A quota wall raises `GeminiQuotaError` on the first response instead of burning the run on retries, and a rejected key raises `GeminiAuthError`.
 
-The default model comes from `GEMINI_MODEL`. Free-tier model names change, so check the list for your key and set it rather than trusting the default:
+The default model comes from `GEMINI_MODEL`, and the built-in default is a fast free-tier one (`gemini-3.5-flash-lite`). Free-tier model names get retired, so check the list for your key and set it rather than trusting the default:
 
 ```bash
-export GEMINI_MODEL=gemini-2.0-flash
+export GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 ## Messy Excel to clean records

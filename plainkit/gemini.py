@@ -19,7 +19,7 @@ from typing import Any, Callable, Mapping, Optional
 from ._http import HttpRequest, HttpResponse, NetworkError, Transport, urllib_transport
 
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
+DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 RETRYABLE_STATUS = frozenset({408, 429, 500, 502, 503, 504})
 
