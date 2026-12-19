@@ -188,7 +188,8 @@ class DedupeResult:
         if not self.duplicates:
             return f"{len(self.unique)} rows in, no duplicates"
         counts = ", ".join(f"{count} by {key}" for key, count in sorted(self.by_key().items()))
-        return f"{len(self.unique) + self.removed} rows in, {len(self.unique)} unique, {self.removed} duplicates ({counts})"
+        plural = "duplicate" if self.removed == 1 else "duplicates"
+        return f"{len(self.unique) + self.removed} rows in, {len(self.unique)} unique, {self.removed} {plural} ({counts})"
 
 
 def dedupe(
