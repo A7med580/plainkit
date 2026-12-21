@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "plainkit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Small, dependency-light Python pieces for the work that repeats on every project: Supabase access, Gemini calls with retry, messy Excel to clean records, contact dedupe, WhatsApp templates."
 readme = "README.md"
 requires-python = ">=3.10"

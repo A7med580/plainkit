@@ -12,6 +12,6 @@ from __future__ import annotations
 
 from . import gemini, leads, sheets, supabase, whatsapp
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = ["gemini", "leads", "sheets", "supabase", "whatsapp", "__version__"]
